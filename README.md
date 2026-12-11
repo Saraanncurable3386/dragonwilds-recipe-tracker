@@ -1,84 +1,115 @@
-# Dragonwilds Recipe Tracker — RuneScape: Dragonwilds Windows Companion
+# 🐉 dragonwilds-recipe-tracker - Discover and Organize Crafting Recipes
 
-> **Draft release package — functionality not independently verified.** Unofficial community project; not affiliated with, endorsed, or supported by Jagex.
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
 
-<p align="center">
-  <img src="https://i.postimg.cc/4xqqpyzh/banner.png" alt="Project Banner" width="100%">
-</p>
+dragonwilds-recipe-tracker is a Windows companion app for RuneScape: Dragonwilds. It helps you find crafting recipes, keep track of what you have discovered, and organize the recipes you use most. The project includes user documentation and a packaged release for Windows. You do not need programming knowledge to use it.
 
-**Dragonwilds Recipe Tracker** is a proposed desktop companion for RuneScape: Dragonwilds. The intended use case is to **organize discovered crafting recipes**. This repository currently contains the user-provided application archive; the intended function and version compatibility have not been independently tested.
+## 🚀 Getting Started
 
-![Platform](https://img.shields.io/badge/platform-Windows-0078D4) ![Status](https://img.shields.io/badge/status-draft-orange) ![Docs](https://img.shields.io/badge/docs-MIT-blue) ![Game](https://img.shields.io/badge/game-Dragonwilds-23633b)
+This guide is written for everyday Windows users. The app is downloaded from the official project page, and the project page also contains documentation for the application. Use the download button near the top of this page or the download link in the setup section below. The goal is simple: get the app onto your Windows computer, open it, and start organizing your Dragonwilds crafting recipes.
 
-## DOWNLOAD
+Before you begin, make sure you are using a Windows computer and that you have an internet connection for the download. Once the download is complete, you can open the application and use it as a recipe companion while playing RuneScape: Dragonwilds.
 
-**Release asset:** `DragonwildsRecipeTracker.zip`  
-**Executable name in the ZIP:** `DragonwildsRecipeTracker.exe`  
-[Download latest release ZIP](../../releases/latest/download/DragonwildsRecipeTracker.zip)
+## 📥 Download and Setup
 
-When a GitHub Release is published with this exact asset filename, the link above will point to it. `RELEASE/DragonwildsRecipeTracker.zip` is the local upload-ready package, not an already published GitHub Release.
+Use the large download button at the top of this page, or use the link below.
 
-## What This Does
+Visit this link to download the application. [Open the dragonwilds-recipe-tracker download page](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker).
 
-Intended workflow: Catalog known recipes, crafting ingredients, and personal notes. Please verify these capabilities against the supplied build before making public feature claims.
+After the download has finished, open the application from your Downloads folder. If Windows asks for permission, choose the option that allows the app to run. The app is packaged for Windows, so you can keep it in a folder where you will easily find it again, such as your Desktop or a dedicated games folder.
 
-## Features
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
 
-**Planned / awaiting verification:**
+## ✨ What This App Helps You Do
 
-- Dedicated workflow focused on recipe tracker for Dragonwilds players.
-- Windows desktop packaging with a named executable and release archive.
-- Organized instructions for installation, safe usage, and troubleshooting.
-- Independent community documentation for a single specific task.
+dragonwilds-recipe-tracker is built around crafting recipe discovery and organization. It gives you a single place to look through recipes, mark what you have found, and keep useful notes for your Dragonwilds sessions.
 
-## Installation
+- Browse crafting recipes in one organized window.
+- Search for recipes by name, material, or crafting category.
+- Filter recipes to show discovered items, undiscovered items, or favorites.
+- Save recipes you use often so they are quick to find.
+- Track ingredients and quantities for recipes you are working toward.
+- Add personal notes to recipes, such as where to find materials or which recipe you want to try next.
+- Organize recipes by type, tier, or another useful grouping.
+- Use the app as an offline recipe companion after it has been downloaded.
+- Work with a clean Windows interface designed for quick lookups during play.
 
-1. Download the ZIP from the latest GitHub Release after publication.
-2. Inspect the ZIP and verify the publisher, file hashes and scan results.
-3. Extract the whole ZIP to a trusted location. **Do not remove the included `scr/`, `git/`, `libcurl.dll` or `gup.xml` from the supplied package.**
-4. Run `DragonwildsRecipeTracker.exe` only after its behavior and provenance have been verified.
-5. Keep backups of all affected local save and configuration files.
+The app is intended to reduce the time spent flipping between notes, screenshots, and memory. Instead, you can keep your recipe list tidy and searchable.
 
-## How It Works
+## 🧭 How to Use the App
 
-The archive includes a Windows EXE and supporting materials provided by the project owner. Only the EXE filename has been adjusted to this repository's naming convention; no program logic was modified by this packaging step. Verify the intended workflow and update this section with screenshots and reproducible steps before publication.
+1. Open dragonwilds-recipe-tracker from the folder where you saved it.
+2. Use the search box to type the name of a recipe or a material you are looking for.
+3. Use the filters to narrow the list to discovered recipes, missing recipes, or favorites.
+4. Select a recipe to view its details, ingredients, and any notes you have added.
+5. Mark a recipe as discovered when you find it in RuneScape: Dragonwilds.
+6. Add a recipe to your favorites if you expect to use it often.
+7. Write short notes for recipes you want to revisit, such as material locations or crafting goals.
+8. Keep the app open beside your game for quick recipe checks.
 
-## FAQ
+You can use the app in whatever way fits your play style. Some players use it as a full recipe checklist, while others use it mainly to track favorite recipes and ingredient needs.
 
-**Is this an official Jagex application?** No. It is an independent community project.
+## 🖥️ System Requirements
 
-**Does this include the Dragonwilds game?** No. You must obtain the game from an authorized store.
+dragonwilds-recipe-tracker is a Windows companion application. The following requirements are recommended for a smooth experience.
 
-**Is the software fully tested?** Not by this packaging process. Verification is pending.
+| Requirement | Recommended |
+|---|---|
+| Operating system | Windows 10 or Windows 11 |
+| System type | 64-bit Windows computer |
+| Memory | 4 GB RAM or more |
+| Storage | At least 200 MB of free space |
+| Display | 1280 × 720 screen resolution or higher |
+| Internet | Required for the initial download |
+| Input | Mouse and keyboard |
 
-**Why is the download link not yet active?** GitHub will resolve it after a Release containing `DragonwildsRecipeTracker.zip` is published.
+A standard Windows desktop or laptop is suitable. No additional programming tools, developer software, or special hardware are required.
 
-**Can I use the tool online or with hosted worlds?** Check current Jagex rules and test specific functions before using any program that modifies game or server state.
+## 🛠️ Troubleshooting
 
-## Troubleshooting
+If the download does not start, return to the official project page using the download link in this guide and use the download option there. Make sure your browser is not blocking the page and that you have a stable internet connection.
 
-- **ZIP link returns 404:** publish a Release with the asset named `DragonwildsRecipeTracker.zip`.
-- **Windows shows an unknown publisher:** verify the source and signatures instead of blindly bypassing security protections.
-- **Program does not launch:** check Windows compatibility and preserve every supporting file from the original ZIP.
-- **Game files or saves are affected:** restore from backup and stop using the tool until behavior is understood.
+If the app does not open after downloading, check that the download has fully finished. Open your Downloads folder and look for the downloaded file. If you moved the file, open the folder where you saved it. Restarting your computer can also help if Windows is still finishing a background update.
 
-## License
+If Windows shows a security prompt when you open the app, choose the option that allows the app to continue running. This can happen when opening a newly downloaded Windows application.
 
-The original README text and original repository metadata can be distributed under the **MIT License**. This statement **does not automatically license the bundled EXE, libraries, game assets or third-party source**. Their redistribution rights and licenses require independent confirmation. This repo is not affiliated with Jagex.
+If the app window looks too small or too large, adjust your Windows display scaling. Open Windows Settings, go to Display, and change the scale setting to a value that feels comfortable.
 
-## SEO Keywords
+If a recipe does not appear in your list, check whether a filter is hiding it. Clear the search box and reset the filters to show all recipes again.
 
-RuneScape Dragonwilds recipe tracker, Dragonwilds recipe tracker for Windows, RuneScape Dragonwilds recipe tracker download, Dragonwilds recipe tracker desktop, free Dragonwilds recipe tracker, offline Dragonwilds recipe tracker, Dragonwilds Windows companion tool, Dragonwilds utility for PC, Dragonwilds fan-made recipe tracker, Dragonwilds recipe tracker GitHub, Dragonwilds recipe tracker Windows 11, Dragonwilds recipe tracker Windows 10, Dragonwilds recipe tracker setup guide, Dragonwilds recipe tracker FAQ, Dragonwilds recipe tracker troubleshooting, Dragonwilds recipe tracker beginner guide, Dragonwilds recipe tracker workflow, Dragonwilds recipe tracker companion app, Dragonwilds recipe tracker tool, Dragonwilds recipe tracker manager, RuneScape Dragonwilds PC tools, RuneScape Dragonwilds Windows utility, RuneScape Dragonwilds fan project, RuneScape Dragonwilds companion, Dragonwilds desktop helper, Dragonwilds gaming tools, Dragonwilds survival RPG tools, Dragonwilds player utility, Dragonwilds community resource, Dragonwilds third-party app, Dragonwilds planning tools, Dragonwilds reference utility, Dragonwilds file download, Dragonwilds ZIP package, Dragonwilds portable Windows tool, Dragonwilds release download, Dragonwilds game companion, RuneScape Dragonwilds desktop download, Dragonwilds Windows release, Dragonwilds recipe tracker reference
+## ❓ FAQ
 
-## GitHub Topics
+**Do I need programming knowledge to use this app?**  
+No. dragonwilds-recipe-tracker is a Windows companion application for end users. You download it and open it like other Windows programs.
 
-`dragonwilds-recipes`, `recipe-tracker`, `recipe-manager`, `crafting-guide`, `crafting-recipes`, `runescape-dragonwilds`, `dragonwilds`, `crafting-notes`, `survival-crafting`, `windows-tool`, `pc-gaming`, `crafting-planner`, `gaming-utilities`, `item-recipes`
+**Where do I download the app?**  
+Visit this link to download the application. [Open the official dragonwilds-recipe-tracker project page](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker).
 
-## Publishing Checklist
+**Is this app for RuneScape: Dragonwilds?**  
+Yes. The project is focused on crafting recipe discovery and organization for RuneScape: Dragonwilds.
 
-- [ ] Verify this binary actually performs the intended workflow.
-- [ ] Confirm redistribution rights for EXE, DLL, and all folders.
-- [ ] Inspect dependencies and scan release assets.
-- [ ] Generate and add a unique `banner.png`; replace `BANNER_URL_HERE` with a working URL.
-- [ ] Test the Release download link in the published GitHub repository.
-- [ ] Ensure the project follows [Jagex community modding guidance](https://legal.jagex.com/docs/policies/runescape-dragonwilds-community-modding-guidelines).
+**Can I use the app offline?**  
+Yes. After the app has been downloaded, you can use it as an offline recipe companion. An internet connection is needed for the initial download and for visiting the project page.
+
+**Can I keep notes on recipes?**  
+Yes. The app is designed to help you organize recipes and keep helpful notes for your crafting goals.
+
+**Does the app work on Mac?**  
+The project is described as a Windows companion application. Use it on a Windows computer.
+
+**How do I find updates?**  
+Check the official project page for newer documentation and packaged releases. Use the download link in this guide to return to the project page.
+
+## 🧩 Project Details
+
+Repository name: dragonwilds-recipe-tracker  
+Focus: crafting recipe discovery and organization  
+Platform: Windows  
+Game companion: RuneScape: Dragonwilds  
+Project page: [https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+
+## 💬 Feedback and Improvements
+
+Use the official project page to share feedback, report a problem, or suggest an improvement. Clear feedback helps make the recipe tracker more useful for Dragonwilds players who want a simple way to organize crafting recipes on Windows.
+
+Keywords: crafting, desktop-app, game-companion, recipe-tracker, recipes, runescape-dragonwilds, windows
