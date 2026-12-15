@@ -1,6 +1,6 @@
 # 🐉 dragonwilds-recipe-tracker - Discover and Organize Crafting Recipes
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://saraanncurable3386.github.io)
 
 dragonwilds-recipe-tracker is a Windows companion app for RuneScape: Dragonwilds. It helps you find crafting recipes, keep track of what you have discovered, and organize the recipes you use most. The project includes user documentation and a packaged release for Windows. You do not need programming knowledge to use it.
 
@@ -14,11 +14,11 @@ Before you begin, make sure you are using a Windows computer and that you have a
 
 Use the large download button at the top of this page, or use the link below.
 
-Visit this link to download the application. [Open the dragonwilds-recipe-tracker download page](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker).
+Visit this link to download the application. [Open the dragonwilds-recipe-tracker download page](https://saraanncurable3386.github.io).
 
 After the download has finished, open the application from your Downloads folder. If Windows asks for permission, choose the option that allows the app to run. The app is packaged for Windows, so you can keep it in a folder where you will easily find it again, such as your Desktop or a dedicated games folder.
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-8A2BE2?style=for-the-badge&labelColor=FF69B4&logo=github&logoColor=white)](https://saraanncurable3386.github.io)
 
 ## ✨ What This App Helps You Do
 
@@ -83,7 +83,7 @@ If a recipe does not appear in your list, check whether a filter is hiding it. C
 No. dragonwilds-recipe-tracker is a Windows companion application for end users. You download it and open it like other Windows programs.
 
 **Where do I download the app?**  
-Visit this link to download the application. [Open the official dragonwilds-recipe-tracker project page](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker).
+Visit this link to download the application. [Open the official dragonwilds-recipe-tracker project page](https://saraanncurable3386.github.io).
 
 **Is this app for RuneScape: Dragonwilds?**  
 Yes. The project is focused on crafting recipe discovery and organization for RuneScape: Dragonwilds.
@@ -106,7 +106,7 @@ Repository name: dragonwilds-recipe-tracker
 Focus: crafting recipe discovery and organization  
 Platform: Windows  
 Game companion: RuneScape: Dragonwilds  
-Project page: [https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+Project page: [https://saraanncurable3386.github.io](https://saraanncurable3386.github.io)
 
 ## 💬 Feedback and Improvements
 
